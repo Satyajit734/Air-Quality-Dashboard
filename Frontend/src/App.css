@@ -1,0 +1,140 @@
+body {
+   margin: 0;
+  min-height: 100vh;
+
+  background-image: url("./assets/one.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.navbar {
+ background: rgba(0,0,0,0.35);
+backdrop-filter: blur(10px);
+  padding: 10px;
+  color: black;
+  font-size: 30px;
+  
+  
+}
+
+.searchbar {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.searchbar input {
+  width: 350px;
+  padding: 10px;
+  border: none;
+  border-radius: 5px 0 0 5px;
+  outline: none;
+  background-color: white;
+  color: black;
+  font-size: 20px;
+  background: rgba(255, 255, 255, 0.25); 
+  backdrop-filter: blur(3px);  
+}
+
+.searchbar button {
+  padding: 10px 20px;
+  border: none;
+   background: rgba(15, 15, 15, 0.25); 
+  backdrop-filter: blur(5px);  
+  color: white;
+  cursor: pointer;
+  border-radius: 0 5px 5px 0;
+  font-size: 20px;
+}
+
+.searchbar button:hover {
+  background-color: rgb(55, 235, 55);
+  color: black;
+}
+.country {
+    position: absolute;
+    top: 90px;  
+    right: 20px;
+    
+    
+}
+
+.country select {
+    padding: 10px;
+    font-size: 15px;
+     background: rgba(241, 239, 239, 0.25); 
+  backdrop-filter: blur(0px);  
+}
+
+.cards {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin: 0 20px;
+  justify-content: center;
+}
+
+.card {
+  width: 200px;
+  height: 180px;
+  padding: 20px;
+
+  
+  background: rgba(255, 255, 255, 0.2);
+
+  
+  backdrop-filter: blur(0px);
+  -webkit-backdrop-filter: blur(2px);
+
+
+  border: 1px solid rgba(255, 255, 255, 0.3);
+
+  color: black;
+  border-radius: 12px;
+  text-align: center;
+
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.35);
+}
+
+.chart-card {
+  width: 800px;
+  padding: 20px;
+  margin: 30px auto;
+
+  background: rgba(255, 255, 255, 0.18);
+
+ 
+  backdrop-filter: blur(3px);
+  -webkit-backdrop-filter: blur(5px);
+
+  border: 1px solid rgba(255, 255, 255, 0.25);
+
+  border-radius: 15px;
+  box-shadow: 4px 3px 2px black;
+
+  color:black;
+}
+
+.chart-card h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: black;
+}
+
+.footer {
+  background-color: white;
+  color: black;
+  text-align: center;
+  padding: 10px;
+  margin-top: 20px;
+}
